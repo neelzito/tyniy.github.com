@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://www.tyniy.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tyniy">
-<meta property="og:title" content="Tyniy – Much smaller photos, no visible difference">
+<meta property="og:title" content="Tyniy – Smaller files. Same detail.">
 <meta property="og:description" content="Free photo and video compressor for iPhone, iPad and Mac. Free up storage right in your photo library. No ads, no subscriptions, everything stays on your device.">
 <meta property="og:image" content="https://www.tyniy.com/assets/og-image.jpg">
 <meta property="og:url" content="https://www.tyniy.com/">
@@ -16,8 +16,8 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="apple-itunes-app" content="app-id=6747710470">
-<meta name="theme-color" content="#ECE9E3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#151514" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F0EEE9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171716" media="(prefers-color-scheme: dark)">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -73,284 +73,129 @@
   ]
 }
 </script>
-<style>
-:root {
-  --body: #ECE9E3;
-  --readout: #DEDAD2;
-  --raised-top: #F4F2ED;
-  --raised-bottom: #E2DED6;
-  --hairline: #CFCAC0;
-  --unlit: #C9C4B9;
-  --ink: #23221F;
-  --ink-2: #6F6B63;
-  --ink-3: #9E9A91;
-  --accent: #EFA21E;
-  --on-accent: #3B2803;
-  --accent-text: #B07612;
-  --shadow: rgba(0, 0, 0, 0.16);
-  --highlight: rgba(255, 255, 255, 0.85);
-  --photo: #1E1E1D;
-  --max: 1080px;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --body: #151514;
-    --readout: #0B0B0A;
-    --raised-top: #252422;
-    --raised-bottom: #141413;
-    --hairline: #2C2B29;
-    --unlit: #3A3936;
-    --ink: #EDEAE3;
-    --ink-2: #8F8B83;
-    --ink-3: #5E5B55;
-    --accent-text: #EFA21E;
-    --shadow: rgba(0, 0, 0, 0.65);
-    --highlight: rgba(255, 255, 255, 0.09);
-  }
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  background: var(--body);
-  color: var(--ink);
-  line-height: 1.55;
-  -webkit-font-smoothing: antialiased;
-}
-a { color: inherit; }
-img { display: block; max-width: 100%; height: auto; }
-.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-
-/* Small widely spaced capitals, like the engravings on a camera top plate */
-.label {
-  font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-2);
-}
-.label.accent { color: var(--accent-text); }
-
-/* Navigation */
-nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--body) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 0.5px solid var(--hairline); }
-nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 17px; }
-.brand img { width: 30px; height: 30px; border-radius: 7px; }
-nav ul { display: flex; gap: 26px; list-style: none; font-size: 14px; }
-nav ul a { text-decoration: none; color: var(--ink-2); }
-nav ul a:hover { color: var(--ink); }
-
-/* Hero */
-.hero { padding: 84px 0 40px; text-align: center; }
-.hero h1 { font-size: clamp(28px, 8.4vw, 72px); line-height: 1.06; letter-spacing: -0.03em; font-weight: 650; margin: 18px auto 20px; }
-.hero p.lead { font-size: clamp(18px, 2vw, 21px); color: var(--ink-2); max-width: 36em; margin: 0 auto; }
-.badges { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 34px; }
-.badge {
-  display: inline-flex; align-items: center; gap: 12px; padding: 10px 20px 10px 12px; border-radius: 16px; text-decoration: none;
-  background: linear-gradient(var(--raised-top), var(--raised-bottom));
-  box-shadow: inset 0 1px 0 var(--highlight), 0 6px 16px var(--shadow), 0 1px 1px var(--shadow);
-  transition: transform 0.15s ease;
-}
-.badge:hover { transform: translateY(-1px); }
-.badge img { width: 40px; height: 40px; border-radius: 10px; }
-.badge span { display: flex; flex-direction: column; text-align: left; line-height: 1.2; }
-.badge small { font-size: 11px; color: var(--ink-2); letter-spacing: 0.04em; }
-.badge strong { font-size: 16px; font-weight: 600; }
-.free-note { margin-top: 18px; font-size: 14px; color: var(--ink-2); }
-.hero-shot { margin: 56px auto 0; max-width: 560px; filter: drop-shadow(0 30px 50px var(--shadow)); }
-.hero-shot .dark { display: none; }
-@media (prefers-color-scheme: dark) { .hero-shot .light { display: none; } .hero-shot .dark { display: block; } }
-
-/* Sections */
-section { padding: 96px 0; }
-section + section { border-top: 0.5px solid var(--hairline); }
-.section-head { text-align: center; max-width: 40em; margin: 0 auto 48px; }
-.section-head h2 { font-size: clamp(32px, 4.2vw, 46px); letter-spacing: -0.025em; line-height: 1.1; font-weight: 650; margin: 14px 0 14px; }
-.section-head p { color: var(--ink-2); font-size: 18px; }
-
-/* Before / after */
-.compare {
-  position: relative; max-width: 900px; margin: 0 auto; border-radius: 18px; overflow: hidden; background: var(--photo);
-  aspect-ratio: 1600 / 1000; touch-action: none; user-select: none; cursor: ew-resize;
-  box-shadow: 0 30px 60px var(--shadow);
-}
-.compare img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.compare .top { clip-path: inset(0 50% 0 0); }
-.compare .divider { position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: rgba(255,255,255,0.9); }
-.compare .knob { position: absolute; top: 50%; left: 50%; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; background: rgba(30,30,29,0.85); border: 1px solid rgba(255,255,255,0.9); }
-.compare .tag { position: absolute; top: 14px; padding: 5px 11px; border-radius: 99px; background: rgba(0,0,0,0.55); color: #fff; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; }
-.compare .tag.l { left: 14px; } .compare .tag.r { right: 14px; }
-.readouts { display: flex; justify-content: center; gap: 14px; margin: 28px auto 0; flex-wrap: wrap; }
-.tile {
-  min-width: 160px; padding: 14px 18px; border-radius: 12px; text-align: left;
-  background: linear-gradient(var(--raised-top), var(--raised-bottom));
-  box-shadow: inset 0 1px 0 var(--highlight), 0 6px 14px var(--shadow);
-}
-.tile .num { font-size: 30px; font-weight: 300; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
-.tile .num small { font-size: 14px; color: var(--ink-2); margin-left: 3px; }
-.fine { text-align: center; color: var(--ink-3); font-size: 13px; margin-top: 18px; }
-
-/* Gallery: the App Store frames, in a strip you can swipe */
-.tabs { display: inline-flex; gap: 4px; padding: 4px; border-radius: 12px; background: var(--readout); margin: 0 auto 32px; }
-.tabs-row { text-align: center; }
-.tabs button {
-  font: inherit; font-size: 14px; font-weight: 600; color: var(--ink-2); background: none; border: 0; border-radius: 9px;
-  padding: 8px 18px; cursor: pointer;
-}
-.tabs button[aria-selected="true"] {
-  color: var(--ink); background: linear-gradient(var(--raised-top), var(--raised-bottom));
-  box-shadow: inset 0 1px 0 var(--highlight), 0 2px 6px var(--shadow);
-}
-.strip {
-  display: grid; grid-auto-flow: column; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
-  padding: 6px 24px 28px; margin: 0 -24px; scrollbar-width: thin; overscroll-behavior-x: contain;
-}
-.strip[hidden] { display: none; }
-.strip figure { scroll-snap-align: center; }
-.strip img { border-radius: 18px; box-shadow: 0 18px 36px var(--shadow); background: var(--readout); }
-.strip.phones-strip { grid-auto-columns: minmax(220px, 1fr); }
-.strip.mac-strip { grid-auto-columns: min(84%, 640px); }
-.strip figcaption { font-size: 14px; color: var(--ink-2); text-align: center; margin-top: 14px; }
-
-/* Steps */
-.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.step { padding: 28px; border-radius: 16px; background: var(--readout); }
-.step .n { width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: grid; place-items: center; font-weight: 600; margin-bottom: 18px; }
-.step h3 { font-size: 19px; margin-bottom: 8px; font-weight: 600; }
-.step p { color: var(--ink-2); font-size: 15.5px; }
-
-/* Features */
-.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--hairline); border: 0.5px solid var(--hairline); border-radius: 16px; overflow: hidden; }
-.feature { background: var(--body); padding: 28px; }
-.feature h3 { font-size: 17px; font-weight: 600; margin: 12px 0 6px; }
-.feature p { color: var(--ink-2); font-size: 15px; }
-.feature .label { font-size: 11px; }
-
-/* Platforms */
-.platform { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
-.platform > * { min-width: 0; }
-h1, h2, h3 { text-wrap: balance; }
-.hero h1 span { display: block; }
-.platform + .platform { margin-top: 96px; }
-.platform.flip { grid-template-columns: 1fr 1.1fr; }
-.platform.flip .shot { order: 2; }
-.platform h2 { font-size: clamp(30px, 3.6vw, 40px); letter-spacing: -0.02em; line-height: 1.12; font-weight: 650; margin: 12px 0 14px; }
-.platform p { color: var(--ink-2); font-size: 17px; }
-.platform ul { margin: 18px 0 26px; padding-left: 0; list-style: none; }
-.platform li { padding: 7px 0 7px 24px; position: relative; font-size: 15.5px; border-bottom: 0.5px solid var(--hairline); }
-.platform li::before { content: ""; position: absolute; left: 2px; top: 15px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
-.phones { display: flex; gap: 18px; justify-content: center; }
-.phones img { width: 46%; border-radius: 28px; box-shadow: 0 0 0 7px #0B0B0A, 0 24px 44px var(--shadow); }
-.phones img:last-child { margin-top: 48px; }
-.mac-shot { filter: drop-shadow(0 26px 44px var(--shadow)); max-width: min(520px, 100%); margin: 0 auto; }
-
-/* Review */
-.quote { max-width: 760px; margin: 0 auto; text-align: center; }
-.quote blockquote p:first-child { font-size: clamp(26px, 3.4vw, 36px); font-weight: 650; letter-spacing: -0.02em; line-height: 1.15; }
-.quote blockquote p + p { color: var(--ink-2); font-size: 18px; margin-top: 16px; }
-.quote cite { display: block; font-style: normal; margin-top: 18px; }
-
-/* FAQ */
-.faq { max-width: 820px; margin: 0 auto; border-top: 0.5px solid var(--hairline); }
-.faq details { border-bottom: 0.5px solid var(--hairline); }
-.faq summary { list-style: none; cursor: pointer; padding: 20px 36px 20px 0; font-size: 17px; font-weight: 600; position: relative; }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; position: absolute; right: 4px; top: 16px; font-size: 24px; font-weight: 300; color: var(--accent-text); }
-.faq details[open] summary::after { content: "–"; }
-.faq details p { color: var(--ink-2); font-size: 16px; padding: 0 0 22px; max-width: 44em; }
-
-/* Comparison table */
-table { width: 100%; max-width: 860px; margin: 0 auto; border-collapse: collapse; font-size: 15.5px; }
-th, td { text-align: left; padding: 15px 14px; border-bottom: 0.5px solid var(--hairline); vertical-align: top; }
-th { font-weight: 600; }
-thead th { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-2); font-weight: 600; }
-td.yes { color: var(--ink); } td.dim { color: var(--ink-2); }
-td .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); margin-right: 8px; vertical-align: 1px; }
-
-/* Closing */
-.closing { text-align: center; }
-.closing img.icon { width: 120px; height: 120px; border-radius: 27px; margin: 0 auto 26px; box-shadow: 0 18px 36px var(--shadow); }
-footer { border-top: 0.5px solid var(--hairline); padding: 32px 0 44px; font-size: 13.5px; color: var(--ink-2); }
-footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-footer a { text-decoration: none; margin-left: 18px; }
-footer a:hover { color: var(--ink); }
-
-@media (max-width: 860px) {
-  .steps, .features { grid-template-columns: 1fr; }
-  .platform, .platform.flip { grid-template-columns: 1fr; gap: 36px; }
-  .platform.flip .shot { order: 0; }
-  nav ul { gap: 16px; }
-  section { padding: 72px 0; }
-  th, td { padding: 12px 8px; font-size: 14px; }
-  .strip.phones-strip { grid-auto-columns: 62%; }
-}
-@media (max-width: 520px) { nav ul li.hide-small { display: none; } footer a { margin: 0 14px 0 0; } }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .badge { transition: none; } }
-</style>
+<link rel="stylesheet" href="site.css">
+<script>try { const mode = localStorage.getItem('tyniy-theme'); if (mode) document.documentElement.dataset.theme = mode; } catch {}</script>
+<script defer src="site.js"></script>
 </head>
-<body>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="#"><img src="assets/icon-mac.png" alt="">Tyniy</a>
-    <ul>
-      <li class="hide-small"><a href="#how">How it works</a></li>
-      <li><a href="#features">Features</a></li>
-      <li class="hide-small"><a href="#faq">FAQ</a></li>
-      <li class="hide-small"><a href="#jpegmini">vs. JPEGmini</a></li>
-      <li><a href="privacy.html">Privacy</a></li>
-    </ul>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div class="label accent">Free for iPhone, iPad and Mac</div>
-    <h1><span>Much smaller photos.</span> <span>No visible difference.</span></h1>
-    <p class="lead">Tyniy compresses your photos and videos so they look the same as the originals but take up a fraction of the space. Free up storage right in your photo library, without deleting a single memory.</p>
-    <div class="badges">
-      <a class="badge" href="https://apps.apple.com/app/id6747710470">
-        <img src="assets/icon-iphone.png" alt="">
-        <span><small>Download on the App Store</small><strong>Tyniy for iPhone &amp; iPad</strong></span>
-      </a>
-      <a class="badge" href="https://apps.apple.com/app/id6748950345?mt=12">
-        <img src="assets/icon-mac.png" alt="">
-        <span><small>Download on the Mac App Store</small><strong>Tyniy for Mac</strong></span>
-      </a>
-    </div>
-    <p class="free-note">100% free. No ads, no subscriptions, no limits. Everything happens on your device.</p>
-    <div class="hero-shot">
-      <img class="light" src="assets/mac-light.webp" alt="The Tyniy window after compressing 12 photos: 94 MB saved, 66% smaller" width="789" height="1100">
-      <img class="dark" src="assets/mac-dark.webp" alt="The Tyniy window while compressing, in dark mode" width="789" height="1100">
-    </div>
-  </div>
-</header>
-
-<section id="compare">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="label accent">Visually identical</div>
-      <h2>Compare it yourself.</h2>
-      <p>A 100% crop of a 24-megapixel photo before and after Tyniy. Drag the divider.</p>
-    </div>
-    <div class="compare" id="slider" role="slider" aria-label="Compare original and compressed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
-      <img src="assets/detail-tyniy.jpg" alt="Detail after compression with Tyniy" width="1600" height="1000" loading="lazy">
-      <img class="top" src="assets/detail-original.jpg" alt="Detail of the original photo" width="1600" height="1000" loading="lazy">
-      <div class="divider"></div><div class="knob"></div>
-      <span class="tag l">ORIGINAL</span><span class="tag r">TYNIY</span>
-    </div>
-    <div class="readouts">
-      <div class="tile"><div class="label">Original</div><div class="num">9.0<small>MB</small></div></div>
-      <div class="tile"><div class="label">Tyniy</div><div class="num">2.4<small>MB</small></div></div>
-      <div class="tile"><div class="label">Smaller</div><div class="num">73<small>%</small></div></div>
-    </div>
-    <p class="fine">Whole-file sizes. For this page both crops were saved the same way, at high JPEG quality. Photo: Unsplash.</p>
-  </div>
+<nav aria-label="Main"><div class="wrap bar">
+<a class="brand" href="#top"><img width="42" height="42" src="assets/apple-touch-icon.png" alt="">Tyniy</a>
+<div id="links"><a href="#compare">Compare</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a></div>
+<div class="tools"><button class="theme" aria-label="Switch color theme"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13A9 9 0 0 1 11 3a9 9 0 1 0 9.9 10Z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+<a class="download" href="#download">Download <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M5 12l7 7 7-7"/></svg></a>
+<button class="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18M3 16h18"/></svg></button></div>
+</div></nav>
+<main id="main">
+<header class="wrap hero">
+<div class="intro">
+<h1>Smaller files.<br>Same detail<span>.</span></h1>
+<p>Compress photos and videos right on your iPhone, iPad or Mac. Keep the detail and get your space back.</p>
+<div class="downloads">
+<a class="store" href="https://apps.apple.com/app/id6747710470"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.1 12.6c0-2 1.2-3.6 3-4.6-1.1-1.5-2.7-2.3-4.4-2.4-1.9-.2-3.5 1.1-4.4 1.1-.9 0-2.3-1.1-3.9-1.1-2 0-3.9 1.2-4.9 3-2.1 3.6-.5 9 1.5 11.9 1 1.5 2 3 3.6 2.9 1.4 0 2-1 3.8-1 1.9 0 2.4 1 3.9 1 1.6 0 2.6-1.5 3.6-2.9.9-1.3 1.5-2.6 1.8-3.6-2.1-.8-3.6-2.4-3.6-4.3ZM15.5 3.7C16.3 2.7 16.9 1.4 16.8 0c-1.3.1-2.8.9-3.7 1.9-.8.9-1.5 2.3-1.3 3.6 1.4.1 2.8-.7 3.7-1.8Z"/></svg><span><small>Download for</small>iPhone &amp; iPad</span></a>
+<a class="store" href="https://apps.apple.com/app/id6748950345?mt=12"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.1 12.6c0-2 1.2-3.6 3-4.6-1.1-1.5-2.7-2.3-4.4-2.4-1.9-.2-3.5 1.1-4.4 1.1-.9 0-2.3-1.1-3.9-1.1-2 0-3.9 1.2-4.9 3-2.1 3.6-.5 9 1.5 11.9 1 1.5 2 3 3.6 2.9 1.4 0 2-1 3.8-1 1.9 0 2.4 1 3.9 1 1.6 0 2.6-1.5 3.6-2.9.9-1.3 1.5-2.6 1.8-3.6-2.1-.8-3.6-2.4-3.6-4.3ZM15.5 3.7C16.3 2.7 16.9 1.4 16.8 0c-1.3.1-2.8.9-3.7 1.9-.8.9-1.5 2.3-1.3 3.6 1.4.1 2.8-.7 3.7-1.8Z"/></svg><span><small>Download for</small>Mac</span></a>
+</div><p class="note">Free to use. No ads or subscriptions.</p>
+</div>
+<div class="gauge" role="img" aria-label="Puffin photo example, 93% smaller, from 7.23 MB to 511 KB">
+<div class="face">
+<svg viewBox="-200 -200 400 400" aria-hidden="true">
+<g class="ticks" stroke="currentColor">
+<path transform="rotate(-135)" d="M0 -177v12" stroke-width="2.2"/>
+<path transform="rotate(-130.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-126)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-121.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-117)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-112.5)" d="M0 -177v8" stroke-width="1.5"/>
+<path transform="rotate(-108)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-103.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-99)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-94.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-90)" d="M0 -177v12" stroke-width="2.2"/>
+<path transform="rotate(-85.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-81)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-76.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-72)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-67.5)" d="M0 -177v8" stroke-width="1.5"/>
+<path transform="rotate(-63)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-58.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-54)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-49.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-45)" d="M0 -177v12" stroke-width="2.2"/>
+<path transform="rotate(-40.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-36)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-31.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-27)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-22.5)" d="M0 -177v8" stroke-width="1.5"/>
+<path transform="rotate(-18)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-13.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-9)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(-4.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(0)" d="M0 -177v12" stroke-width="2.2"/>
+<path transform="rotate(4.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(9)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(13.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(18)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(22.5)" d="M0 -177v8" stroke-width="1.5"/>
+<path transform="rotate(27)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(31.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(36)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(40.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(45)" d="M0 -177v12" stroke-width="2.2"/>
+<path transform="rotate(49.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(54)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(58.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(63)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(67.5)" d="M0 -177v8" stroke-width="1.5"/>
+<path transform="rotate(72)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(76.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(81)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(85.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(90)" d="M0 -177v12" stroke-width="2.2"/>
+<path transform="rotate(94.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(99)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(103.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(108)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(112.5)" d="M0 -177v8" stroke-width="1.5"/>
+<path transform="rotate(117)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(121.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(126)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(130.5)" d="M0 -177v5" stroke-width="1.5"/>
+<path transform="rotate(135)" d="M0 -177v12" stroke-width="2.2"/></g>
+<g fill="none" stroke-width="12" stroke-linecap="round" transform="rotate(135)">
+<circle class="track" r="149" pathLength="100" stroke-dasharray="75 100"/>
+<circle class="arc" r="149" pathLength="100" stroke-dasharray="69.75 100"/>
+</g>
+<g class="needle"><circle cy="-149" r="10" fill="#faa518"/></g>
+</svg>
+<div class="reading"><span class="label">Puffin.jpg</span><strong>93<span>%</span></strong><span>smaller</span></div>
+<div class="sizes"><span>7.23 MB</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-6-6 6 6-6 6"/></svg><span>511 KB</span></div>
+</div></div></header>
+<section id="compare" class="wrap" aria-label="Compare photos">
+<div class="photo">
+<img src="assets/puffin-tyniy.webp" alt="Puffin after compression" width="2200" height="1467">
+<img class="original" src="assets/puffin-original.webp" alt="Original puffin" width="2200" height="1467">
+<span class="tag before">Original <b>7.23 MB</b></span><span class="tag after">Tyniy <b>511 KB</b></span>
+<div class="split"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8-4 4 4 4m6-8 4 4-4 4"/></svg></div>
+<input type="range" min="0" max="100" value="50" aria-label="Original photo width" aria-describedby="instruction">
+</div>
+<div class="caption"><div><h2>See for yourself.</h2><p id="instruction">Drag the divider to compare the original with Tyniy’s version.</p></div>
+<div class="samples" role="group" aria-label="Choose a photo"><button aria-pressed="true" data-photo="puffin">Puffin</button><button aria-pressed="false" data-photo="pine">Pine cone</button></div></div>
+<p class="fine" id="source" aria-live="polite">Full file sizes shown. The original is 6144 × 4096 and the compressed photo is 3000 × 2000. Both previews are scaled to fit.</p>
 </section>
-
+<section id="how" class="wrap block">
+<div class="label">How it works</div><h2>Three steps to smaller files.</h2>
+<div class="steps">
+<div><span>01</span><h3>Choose your files</h3><p>Pick photos and videos, scan your library for large files or drop a whole folder onto Tyniy for Mac.</p></div>
+<div><span>02</span><h3>Let Tyniy compress</h3><p>Tyniy checks each result on your device. If a file is already small, it leaves it alone.</p></div>
+<div><span>03</span><h3>Keep the version you want</h3><p>Compare the details before replacing photos in your library. On Mac, choose whether to save copies or replace files before you start.</p></div>
+</div></section>
 <section id="gallery">
-  <div class="wrap">
+  <div class="wrap" id="apps">
     <div class="section-head">
-      <div class="label accent">A closer look</div>
-      <h2>Calm on the outside.</h2>
-      <p>One dial, three readouts and your files. Inspired by classic camera design, in light and dark.</p>
+      <div class="label accent">App gallery</div>
+      <h2>On your devices.</h2>
+      <p>See how Tyniy handles a batch, then take a closer look at a single photo.</p>
     </div>
     <div class="tabs-row">
       <div class="tabs" role="tablist" aria-label="Choose a device">
@@ -358,129 +203,61 @@ footer a:hover { color: var(--ink); }
         <button role="tab" id="tab-mac" aria-controls="strip-mac" aria-selected="false" tabindex="-1">Mac</button>
       </div>
     </div>
+
     <div class="strip phones-strip" id="strip-iphone" role="tabpanel" aria-labelledby="tab-iphone" tabindex="0">
       <figure><img src="assets/store/iphone-01-hero.webp" alt="Free up space. Same photos. Tyniy on iPhone after a run: 63 MB saved, 66% smaller" width="660" height="1434" loading="lazy"><figcaption>Space back, right in your library</figcaption></figure>
       <figure><img src="assets/store/iphone-02-batch.webp" alt="Pick photos. Tyniy does the rest. Tyniy compressing a batch in dark mode" width="660" height="1434" loading="lazy"><figcaption>Whole albums at once</figcaption></figure>
       <figure><img src="assets/store/iphone-03-compare.webp" alt="Compare it yourself. The original and Tyniy's version side by side, 9 MB to 2.4 MB" width="660" height="1434" loading="lazy"><figcaption>Compare any photo with its original</figcaption></figure>
-      <figure><img src="assets/store/iphone-04-promise.webp" alt="Your photos stay on your iPhone. No accounts, no uploads, no ads, no tracking" width="660" height="1434" loading="lazy"><figcaption>Private by design</figcaption></figure>
+
     </div>
     <div class="strip mac-strip" id="strip-mac" role="tabpanel" aria-labelledby="tab-mac" tabindex="0" hidden>
       <figure><img src="assets/store/mac-01-hero.webp" alt="Much smaller photos. No visible difference. Tyniy for Mac after compressing 12 photos" width="1440" height="900" loading="lazy"><figcaption>Drop photos and videos, get files often more than half smaller</figcaption></figure>
       <figure><img src="assets/store/mac-02-batch.webp" alt="Whole photoshoots in one go. Tyniy for Mac compressing several photos at once" width="1440" height="900" loading="lazy"><figcaption>Whole photoshoots in one go</figcaption></figure>
       <figure><img src="assets/store/mac-03-compare.webp" alt="Compare it yourself. Tyniy's compare view with the original on the left" width="1440" height="900" loading="lazy"><figcaption>Check any photo at 100%</figcaption></figure>
       <figure><img src="assets/store/mac-04-safe.webp" alt="Safe by design. Replaced originals go to the Trash, where you can restore them" width="1440" height="900" loading="lazy"><figcaption>Originals go to the Trash, where you can restore them</figcaption></figure>
-      <figure><img src="assets/store/mac-05-promise.webp" alt="Your photos stay on your Mac. JPEG, HEIC, PNG, MP4, MOV, watch folders, Finder right-click, Shortcuts" width="1440" height="900" loading="lazy"><figcaption>Watch folders, Finder and Shortcuts</figcaption></figure>
+
     </div>
+    <div class="paging"><button aria-label="Previous screenshot">←</button><button aria-label="Next screenshot">→</button></div>
   </div>
 </section>
 
-<section id="how">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="label accent">Drop and done</div>
-      <h2>No settings to learn.</h2>
-      <p>Tyniy works out how much each photo can be compressed without a visible change, so you don't have to.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="n">1</div><h3>Add photos</h3><p>Pick photos and videos on iPhone and iPad, or scan your library to see where the space is. On the Mac, drop files and folders or open your Photos library.</p></div>
-      <div class="step"><div class="n">2</div><h3>Tyniy compresses</h3><p>Compression starts right away, several photos at once. Every result is checked, and files that can't get meaningfully smaller are left exactly as they are.</p></div>
-      <div class="step"><div class="n">3</div><h3>Space is back</h3><p>The smaller files take the originals' place, with the same date, location and albums. Originals go to Recently Deleted or the Trash, where you can restore them.</p></div>
-    </div>
-  </div>
-</section>
 
-<section id="features">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="label accent">Features</div>
-      <h2>Simple outside. Careful inside.</h2>
-    </div>
-    <div class="features">
-      <div class="feature"><div class="label">Library scan</div><h3>See where the space is</h3><p>Tyniy scans your library and shows how much each kind of photo and video could free, then compresses them with one tap.</p></div>
-      <div class="feature"><div class="label">Engine</div><h3>jpegli encoder</h3><p>Photos are encoded with jpegli, a modern JPEG encoder that targets what the human eye can actually see.</p></div>
-      <div class="feature"><div class="label">Videos</div><h3>Smaller videos</h3><p>An HEVC encoder tries several quality steps for each clip and keeps the smallest result that still looks the same.</p></div>
-      <div class="feature"><div class="label">Live Photos</div><h3>Still Live Photos</h3><p>The photo and its motion are compressed together and checked as a pair before anything is replaced.</p></div>
-      <div class="feature"><div class="label">Safety</div><h3>Originals you can restore</h3><p>Replaced originals go to Recently Deleted in Photos or the Trash on the Mac. On an SD card, Tyniy asks before overwriting.</p></div>
-      <div class="feature"><div class="label">Metadata</div><h3>EXIF and colors kept</h3><p>Camera, lens, date, GPS, orientation and color profiles carry over, so Display P3 and HDR photos keep their colors.</p></div>
-      <div class="feature"><div class="label">Formats</div><h3>JPEG, HEIC, PNG, MP4, MOV</h3><p>Screenshots shrink a lot while staying sharp. Optionally convert photos to WebP or AVIF for websites.</p></div>
-      <div class="feature"><div class="label">Mac</div><h3>Watch folders, Finder, Shortcuts</h3><p>Compress new files in folders like Downloads automatically, right-click in Finder, or use the "Compress Files" action.</p></div>
-      <div class="feature"><div class="label">Privacy</div><h3>Nothing leaves your device</h3><p>No accounts, no uploads, no analytics. Tyniy works completely offline.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="apps">
-  <div class="wrap">
-    <div class="platform flip">
-      <div class="shot phones">
-        <img src="assets/iphone-done-light.jpg" alt="Tyniy on iPhone after compressing 8 photos" width="598" height="1300" loading="lazy">
-        <img src="assets/iphone-work-dark.jpg" alt="Tyniy on iPhone while compressing, in dark mode" width="598" height="1300" loading="lazy">
-      </div>
-      <div>
-        <div class="label accent">Tyniy for iPhone &amp; iPad</div>
-        <h2>Free up iPhone storage without deleting photos.</h2>
-        <p>Pick photos and videos, or let Tyniy find what can get smaller. The smaller versions go back into your library with their original date, location, favorites and albums.</p>
-        <ul>
-          <li>Scan your library to see how much space you could free</li>
-          <li>iOS asks once per run before anything is replaced</li>
-          <li>Originals go to Recently Deleted, where you can restore them</li>
-          <li>Compress photos right on an SD card, before you import them</li>
-        </ul>
-        <a class="badge" href="https://apps.apple.com/app/id6747710470"><img src="assets/icon-iphone.png" alt=""><span><small>App Store</small><strong>Get Tyniy for iPhone</strong></span></a>
-      </div>
-    </div>
-    <div class="platform">
-      <div class="shot"><img class="mac-shot" src="assets/mac-dark.webp" alt="Tyniy for Mac compressing photos, the dial glowing orange" width="789" height="1100" loading="lazy"></div>
-      <div>
-        <div class="label accent">Tyniy for Mac</div>
-        <h2>Whole photoshoots in one go.</h2>
-        <p>Drop files or folders from your Mac, an SD card or an external drive, or compress right in your Photos library. Tens of thousands of files are no problem.</p>
-        <ul>
-          <li>Compress and scan your Photos library on the Mac</li>
-          <li>Replace originals, save next to them, or save to a folder</li>
-          <li>Put Back Original if you change your mind</li>
-          <li>Watch folders, Finder right-click and Shortcuts</li>
-        </ul>
-        <a class="badge" href="https://apps.apple.com/app/id6748950345?mt=12"><img src="assets/icon-mac.png" alt=""><span><small>Mac App Store</small><strong>Get Tyniy for Mac</strong></span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
+<section class="wrap block columns" id="features"><div><div class="label">Features</div><h2>More control when you need it.</h2></div><div>
+<details open><summary>Photos, videos and Live Photos</summary><p>Tyniy uses jpegli for JPEG photos and HEVC for video. It can compress the still and motion parts of a Live Photo together. PNG screenshots keep their transparency.</p></details>
+<details><summary>Formats and presets</summary><p>Start with JPEG, HEIC, PNG, MP4 or MOV. Choose Archive, Web or Share, or save your own preset. Export WebP or AVIF for the web or set a target file size.</p></details>
+<details><summary>Dates, locations and albums</summary><p>Keep dates, locations, favorites and album membership in Photos. Retain camera metadata and color profiles, or strip GPS and EXIF before sharing.</p></details>
+<details><summary>iPhone and iPad</summary><p>Find the largest items in your library, compress from the share sheet and follow a batch in the Dynamic Island on supported devices. See your savings in a widget.</p></details>
+<details><summary>Mac and automation</summary><p>Use Tyniy from the menu bar, paste a clipboard image with ⌘V or drop a folder into the window. Watch Folders handles new files automatically. Finder and Shortcuts can start a batch too.</p></details>
+<details id="sd-card"><summary>SD cards and external drives</summary><p>Connect a card reader to your iPhone or iPad. Choose files or the DCIM folder in Files, then select Save to Files. Save copies to a folder or choose Replace Originals. Check your backup first. A card has no Recently Deleted folder.</p></details>
+<details><summary>Privacy and offline use</summary><p>Compression runs on your device, even offline. Tyniy needs no account and collects no analytics. <a href="privacy.html">Read the privacy policy</a>.</p></details>
+</div></section>
 <section id="review">
   <div class="wrap quote">
-    <div class="label accent">From the Mac App Store</div>
+
     <blockquote>
       <p>“Too good to be free!”</p>
       <p>“It compresses your photos, and so far I find no perceptible quality loss. I’ve been using JPEGMini for years …”</p>
     </blockquote>
-    <cite class="label">App Store review, United States</cite>
+    <cite class="label">Mac App Store review, United States</cite>
   </div>
 </section>
 
-<section id="sd-card">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="label accent">For photographers</div>
-      <h2>Compress on the card, before you import.</h2>
-      <p>Connect your camera's SD card to your iPhone or iPad with a card reader. Tyniy compresses the photos straight from the card, so only the smaller files end up in your library, your laptop or your cloud.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="n">1</div><h3>Plug in the card</h3><p>Use any USB-C or Lightning SD card reader. The card shows up in the Files app, with no import needed.</p></div>
-      <div class="step"><div class="n">2</div><h3>Choose from Files</h3><p>In Tyniy, tap Choose from Files and pick photos or the whole DCIM folder. Tyniy compresses them right away.</p></div>
-      <div class="step"><div class="n">3</div><h3>Replace on the card</h3><p>Tap Save to Files, then Replace Originals. The smaller files take the originals' place on the card, ready to import.</p></div>
-    </div>
-    <p class="fine">A card has no Recently Deleted, so Tyniy asks before overwriting anything. Prefer to keep the originals? Save the smaller files to another folder instead. Works with JPEG, HEIC, PNG, MP4 and MOV, and with external SSDs and USB drives too.</p>
-  </div>
-</section>
 
-<section id="jpegmini">
-  <div class="wrap">
+<section id="faq">
+  <div class="wrap columns">
     <div class="section-head">
-      <div class="label accent">A free JPEGmini alternative</div>
-      <h2>Tyniy vs. JPEGmini</h2>
-      <p>Both shrink photos without visible loss. Here's how they differ.</p>
+      <div class="label accent">FAQ</div>
+      <h2>Common questions.</h2>
     </div>
+    <div class="faq">
+      <details><summary>How do I compress photos on my iPhone without losing quality?</summary><p>Install Tyniy, tap + and pick photos and videos, or scan your library to see what can get smaller. Tyniy compresses each photo only as far as it can without a visible change, then puts the smaller version in your library with its date, location, favorites and albums. iOS asks you to confirm before anything is replaced.</p></details>
+      <details><summary>Can I get my original photos back?</summary><p>Yes. Replaced originals go to Recently Deleted in Photos on iPhone and iPad, and to the Trash on the Mac, where you can restore them until they're emptied. Files on an SD card or a drive connected to an iPhone or iPad are overwritten in place, so Tyniy asks first, and you can save to another folder instead.</p></details>
+      <details><summary>Why does Tyniy say some photos are “already small”?</summary><p>Tyniy leaves a file untouched when it can't be made meaningfully smaller. Photos taken with a recent iPhone in HEIC are often already efficient. Older JPEGs, photos from cameras, screenshots and videos usually shrink the most.</p></details>
+      <details><summary>Does Tyniy compress videos and Live Photos?</summary><p>Yes. Videos are compressed with HEVC, trying several quality steps per clip and keeping the smallest result that still looks the same. Live Photos are compressed together with their motion and stay Live Photos.</p></details>
+      <details><summary>Is Tyniy really free?</summary><p>Yes. Tyniy is free on iPhone, iPad and Mac, with no ads, no subscriptions, no in-app purchases and no limits.</p></details>
+      <details><summary>Are my photos uploaded anywhere?</summary><p>No. Tyniy compresses everything on your device and makes no network connections. There are no accounts, no analytics and no tracking. See the <a href="privacy.html">privacy policy</a>.</p></details>
+      <details><summary>Is Tyniy a free JPEGmini alternative?</summary><p>Yes. Like JPEGmini, Tyniy shrinks photos without visible loss, but it's free without daily limits, runs on iPhone and iPad as well as the Mac, and includes PNG, video, WebP and AVIF output and watch folders. See the <a href="#jpegmini">comparison</a>.</p></details>
+      <details id="jpegmini"><summary>Tyniy vs. JPEGmini</summary>
     <table>
       <thead><tr><th></th><th>Tyniy</th><th>JPEGmini</th></tr></thead>
       <tbody>
@@ -494,93 +271,16 @@ footer a:hover { color: var(--ink); }
       </tbody>
     </table>
     <p class="fine">JPEGmini is a trademark of its owner. Based on jpegmini.com/pricing, October 2026.</p>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="label accent">Questions</div>
-      <h2>Good to know.</h2>
-    </div>
-    <div class="faq">
-      <details><summary>How do I compress photos on my iPhone without losing quality?</summary><p>Install Tyniy, tap + and pick photos and videos, or scan your library to see what can get smaller. Tyniy compresses each photo only as far as it can without a visible change, then puts the smaller version in your library with its date, location, favorites and albums. iOS asks you to confirm before anything is replaced.</p></details>
-      <details><summary>Can I get my original photos back?</summary><p>Yes. Replaced originals go to Recently Deleted in Photos on iPhone and iPad, and to the Trash on the Mac, where you can restore them until they're emptied. Files on an SD card or a drive connected to an iPhone or iPad are overwritten in place, so Tyniy asks first, and you can save to another folder instead.</p></details>
-      <details><summary>Why does Tyniy say some photos are “already small”?</summary><p>Tyniy leaves a file untouched when it can't be made meaningfully smaller. Photos taken with a recent iPhone in HEIC are often already efficient. Older JPEGs, photos from cameras, screenshots and videos usually shrink the most.</p></details>
-      <details><summary>Does Tyniy compress videos and Live Photos?</summary><p>Yes. Videos are compressed with HEVC, trying several quality steps per clip and keeping the smallest result that still looks the same. Live Photos are compressed together with their motion and stay Live Photos.</p></details>
-      <details><summary>Is Tyniy really free?</summary><p>Yes. Tyniy is free on iPhone, iPad and Mac, with no ads, no subscriptions, no in-app purchases and no limits.</p></details>
-      <details><summary>Are my photos uploaded anywhere?</summary><p>No. Tyniy compresses everything on your device and makes no network connections. There are no accounts, no analytics and no tracking. See the <a href="privacy.html">privacy policy</a>.</p></details>
-      <details><summary>Is Tyniy a free JPEGmini alternative?</summary><p>Yes. Like JPEGmini, Tyniy shrinks photos without visible loss, but it's free without daily limits, runs on iPhone and iPad as well as the Mac, and includes PNG, video, WebP and AVIF output and watch folders. See the <a href="#jpegmini">comparison</a>.</p></details>
+      </details>
     </div>
   </div>
 </section>
 
-<section class="closing">
-  <div class="wrap">
-    <img class="icon" src="assets/icon-mac.png" alt="Tyniy app icon" width="120" height="120" loading="lazy">
-    <div class="section-head" style="margin-bottom: 0">
-      <h2>Get your storage back.</h2>
-      <p>Free, private and simple. On iPhone, iPad and Mac.</p>
-    </div>
-    <div class="badges">
-      <a class="badge" href="https://apps.apple.com/app/id6747710470"><img src="assets/icon-iphone.png" alt=""><span><small>App Store</small><strong>Tyniy for iPhone &amp; iPad</strong></span></a>
-      <a class="badge" href="https://apps.apple.com/app/id6748950345?mt=12"><img src="assets/icon-mac.png" alt=""><span><small>Mac App Store</small><strong>Tyniy for Mac</strong></span></a>
-    </div>
-  </div>
-</section>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 MILIVON</span>
-    <span><a href="mailto:contact@tyniy.com">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></span>
-  </div>
-</footer>
-
-<script>
-// Before / after: drag (mouse or touch) or use the arrow keys
-(function () {
-  const slider = document.getElementById('slider');
-  const top = slider.querySelector('.top'), divider = slider.querySelector('.divider'), knob = slider.querySelector('.knob');
-  let value = 50, dragging = false;
-  function set(v) {
-    value = Math.max(0, Math.min(100, v));
-    top.style.clipPath = 'inset(0 ' + (100 - value) + '% 0 0)';
-    divider.style.left = knob.style.left = value + '%';
-    slider.setAttribute('aria-valuenow', Math.round(value));
-  }
-  function fromEvent(e) {
-    const r = slider.getBoundingClientRect();
-    set(((e.clientX - r.left) / r.width) * 100);
-  }
-  slider.addEventListener('pointerdown', e => { dragging = true; slider.setPointerCapture(e.pointerId); fromEvent(e); });
-  slider.addEventListener('pointermove', e => { if (dragging) fromEvent(e); });
-  slider.addEventListener('pointerup', () => { dragging = false; });
-  slider.addEventListener('keydown', e => {
-    if (e.key === 'ArrowLeft') { set(value - 5); e.preventDefault(); }
-    if (e.key === 'ArrowRight') { set(value + 5); e.preventDefault(); }
-  });
-})();
-
-// Gallery tabs: iPhone & iPad / Mac
-(function () {
-  const tabs = [...document.querySelectorAll('#gallery [role="tab"]')];
-  function select(tab) {
-    tabs.forEach(t => {
-      const on = t === tab;
-      t.setAttribute('aria-selected', on);
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
-    });
-  }
-  tabs.forEach((tab, i) => {
-    tab.addEventListener('click', () => select(tab));
-    tab.addEventListener('keydown', e => {
-      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
-      const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
-      select(next); next.focus(); e.preventDefault();
-    });
-  });
-})();
-</script>
-</body>
-</html>
+<section id="download" class="wrap block"><img width="96" height="96" src="assets/icon-iphone.png" alt=""><h2>Make room for more.</h2><p>Free for iPhone, iPad and Mac.</p><div class="downloads">
+<a class="store" href="https://apps.apple.com/app/id6747710470"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.1 12.6c0-2 1.2-3.6 3-4.6-1.1-1.5-2.7-2.3-4.4-2.4-1.9-.2-3.5 1.1-4.4 1.1-.9 0-2.3-1.1-3.9-1.1-2 0-3.9 1.2-4.9 3-2.1 3.6-.5 9 1.5 11.9 1 1.5 2 3 3.6 2.9 1.4 0 2-1 3.8-1 1.9 0 2.4 1 3.9 1 1.6 0 2.6-1.5 3.6-2.9.9-1.3 1.5-2.6 1.8-3.6-2.1-.8-3.6-2.4-3.6-4.3ZM15.5 3.7C16.3 2.7 16.9 1.4 16.8 0c-1.3.1-2.8.9-3.7 1.9-.8.9-1.5 2.3-1.3 3.6 1.4.1 2.8-.7 3.7-1.8Z"/></svg><span><small>Download for</small>iPhone &amp; iPad</span></a>
+<a class="store" href="https://apps.apple.com/app/id6748950345?mt=12"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.1 12.6c0-2 1.2-3.6 3-4.6-1.1-1.5-2.7-2.3-4.4-2.4-1.9-.2-3.5 1.1-4.4 1.1-.9 0-2.3-1.1-3.9-1.1-2 0-3.9 1.2-4.9 3-2.1 3.6-.5 9 1.5 11.9 1 1.5 2 3 3.6 2.9 1.4 0 2-1 3.8-1 1.9 0 2.4 1 3.9 1 1.6 0 2.6-1.5 3.6-2.9.9-1.3 1.5-2.6 1.8-3.6-2.1-.8-3.6-2.4-3.6-4.3ZM15.5 3.7C16.3 2.7 16.9 1.4 16.8 0c-1.3.1-2.8.9-3.7 1.9-.8.9-1.5 2.3-1.3 3.6 1.4.1 2.8-.7 3.7-1.8Z"/></svg><span><small>Download for</small>Mac</span></a>
+</div></section></main>
+<footer><div class="wrap"><a class="brand" href="index.html"><img width="36" height="36" src="assets/apple-touch-icon.png" alt="">Tyniy</a>
+<span>© 2026 MILIVON</span><div><a href="mailto:contact@tyniy.com">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div></div></footer>
+</body></html>
