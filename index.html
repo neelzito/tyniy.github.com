@@ -3,18 +3,27 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tyniy – Free Photo &amp; Video Compressor for iPhone, iPad and Mac</title>
-<meta name="description" content="Compress photos and videos on iPhone, iPad and Mac and free up storage without visible quality loss. Keeps date, location and albums. A free JPEGmini alternative: no ads, no subscriptions, 100% on-device.">
+<title>Tyniy – Free Photo &amp; Video Compressor for iPhone, iPad &amp; Mac</title>
+<meta name="description" content="Compress photos and videos on iPhone, iPad and Mac without visible quality loss. Keeps dates, location and albums. Free, on-device JPEGmini alternative.">
 <link rel="canonical" href="https://www.tyniy.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tyniy">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="Tyniy – Smaller files. Same detail.">
 <meta property="og:description" content="Free photo and video compressor for iPhone, iPad and Mac. Free up storage right in your photo library. No ads, no subscriptions, everything stays on your device.">
 <meta property="og:image" content="https://www.tyniy.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tyniy gauge showing a 7.23 MB puffin photo compressed by 93% to 511 KB">
 <meta property="og:url" content="https://www.tyniy.com/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="twitter:title" content="Tyniy – Smaller files. Same detail.">
+<meta name="twitter:description" content="Free photo and video compressor for iPhone, iPad and Mac. Free up storage right in your photo library. No ads, no subscriptions, everything stays on your device.">
+<meta name="twitter:image" content="https://www.tyniy.com/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="Tyniy gauge showing a 7.23 MB puffin photo compressed by 93% to 511 KB">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <meta name="apple-itunes-app" content="app-id=6747710470">
 <meta name="theme-color" content="#F0EEE9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171716" media="(prefers-color-scheme: dark)">
@@ -23,51 +32,100 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://www.tyniy.com/#website",
+      "name": "Tyniy",
+      "url": "https://www.tyniy.com/",
+      "publisher": { "@id": "https://www.tyniy.com/#org" }
+    },
+    {
       "@type": "Organization",
       "@id": "https://www.tyniy.com/#org",
       "name": "MILIVON",
       "url": "https://www.tyniy.com/",
-      "email": "contact@tyniy.com"
+      "email": "contact@tyniy.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.tyniy.com/assets/icon-iphone.png",
+        "width": 512,
+        "height": 512
+      }
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://www.tyniy.com/#ios-app",
       "name": "Tyniy: Compress Photo & Video",
       "operatingSystem": "iOS, iPadOS",
       "applicationCategory": "MultimediaApplication",
-      "url": "https://apps.apple.com/app/id6747710470",
+      "applicationSubCategory": "Photo & Video",
+      "isAccessibleForFree": true,
+      "url": "https://www.tyniy.com/",
+      "downloadUrl": "https://apps.apple.com/app/id6747710470",
+      "installUrl": "https://apps.apple.com/app/id6747710470",
       "image": "https://www.tyniy.com/assets/icon-iphone.png",
+      "screenshot": [
+        "https://www.tyniy.com/assets/store/iphone-01-hero.webp",
+        "https://www.tyniy.com/assets/store/iphone-02-batch.webp",
+        "https://www.tyniy.com/assets/store/iphone-03-compare.webp"
+      ],
       "description": "Compress photos and videos right in your iPhone or iPad photo library and free up storage without visible quality loss.",
+      "featureList": [
+        "Compress JPEG, HEIC, PNG, Live Photos and HEVC video on-device",
+        "Preserves capture dates, GPS locations, favorites and albums in Photos",
+        "Interactive before-and-after comparison view",
+        "Export WebP or AVIF, share sheet integration, Dynamic Island and widgets",
+        "100% offline with no ads, subscriptions or tracking"
+      ],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "publisher": { "@id": "https://www.tyniy.com/#org" }
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://www.tyniy.com/#mac-app",
       "name": "Tyniy Image & Video Compressor",
       "operatingSystem": "macOS",
       "applicationCategory": "MultimediaApplication",
-      "url": "https://apps.apple.com/app/id6748950345",
+      "applicationSubCategory": "Photo & Video",
+      "isAccessibleForFree": true,
+      "url": "https://www.tyniy.com/",
+      "downloadUrl": "https://apps.apple.com/app/id6748950345",
+      "installUrl": "https://apps.apple.com/app/id6748950345",
       "image": "https://www.tyniy.com/assets/icon-mac.png",
+      "screenshot": [
+        "https://www.tyniy.com/assets/store/mac-01-hero.webp",
+        "https://www.tyniy.com/assets/store/mac-02-batch.webp",
+        "https://www.tyniy.com/assets/store/mac-03-compare.webp",
+        "https://www.tyniy.com/assets/store/mac-04-safe.webp"
+      ],
       "description": "Compress JPEG, HEIC, PNG, MP4 and MOV files and your Photos library on the Mac without visible quality loss. Watch folders, Finder and Shortcuts.",
+      "featureList": [
+        "Compress JPEG, HEIC, PNG, MP4 and MOV files on-device without visible quality loss",
+        "Export WebP and AVIF or target specific file sizes with custom presets",
+        "Watch Folders, menu bar access, Finder Quick Actions and Shortcuts automation",
+        "Moves replaced originals safely to the Trash",
+        "100% offline with no ads, subscriptions or tracking"
+      ],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "publisher": { "@id": "https://www.tyniy.com/#org" }
     },
     {
       "@type": "FAQPage",
+      "@id": "https://www.tyniy.com/#faq",
       "mainEntity": [
         { "@type": "Question", "name": "How do I compress photos on my iPhone without losing quality?",
           "acceptedAnswer": { "@type": "Answer", "text": "Install Tyniy, tap + and pick photos and videos, or scan your library to see what can get smaller. Tyniy compresses each photo only as far as it can without a visible change, then puts the smaller version in your library with its date, location, favorites and albums. iOS asks you to confirm before anything is replaced." } },
         { "@type": "Question", "name": "Can I get my original photos back?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Replaced originals go to Recently Deleted in Photos on iPhone and iPad, and to the Trash on the Mac, where you can restore them until they are emptied. Files on an SD card or drive connected to an iPhone or iPad are overwritten in place, so Tyniy asks first, and you can save to another folder instead." } },
-        { "@type": "Question", "name": "Why does Tyniy say some photos are already small?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Replaced originals go to Recently Deleted in Photos on iPhone and iPad, and to the Trash on the Mac, where you can restore them until they're emptied. Files on an SD card or a drive connected to an iPhone or iPad are overwritten in place, so Tyniy asks first, and you can save to another folder instead." } },
+        { "@type": "Question", "name": "Why does Tyniy say some photos are “already small”?",
           "acceptedAnswer": { "@type": "Answer", "text": "Tyniy leaves a file untouched when it can't be made meaningfully smaller. Photos taken with a recent iPhone in HEIC are often already efficient. Older JPEGs, photos from cameras, screenshots and videos usually shrink the most." } },
         { "@type": "Question", "name": "Does Tyniy compress videos and Live Photos?",
           "acceptedAnswer": { "@type": "Answer", "text": "Yes. Videos are compressed with HEVC, trying several quality steps per clip and keeping the smallest result that still looks the same. Live Photos are compressed together with their motion and stay Live Photos." } },
         { "@type": "Question", "name": "Is Tyniy really free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tyniy is free on iPhone, iPad and Mac with no ads, no subscriptions, no in-app purchases and no limits." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Tyniy is free on iPhone, iPad and Mac, with no ads, no subscriptions, no in-app purchases and no limits." } },
         { "@type": "Question", "name": "Are my photos uploaded anywhere?",
           "acceptedAnswer": { "@type": "Answer", "text": "No. Tyniy compresses everything on your device and makes no network connections. There are no accounts, no analytics and no tracking." } },
         { "@type": "Question", "name": "Is Tyniy a free JPEGmini alternative?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Like JPEGmini, Tyniy shrinks photos without visible loss, but it is free without daily limits, runs on iPhone and iPad as well as the Mac, and includes PNG, video, WebP and AVIF output and watch folders." } }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Like JPEGmini, Tyniy shrinks photos without visible loss, but it's free without daily limits, runs on iPhone and iPad as well as the Mac, and includes PNG, video, WebP and AVIF output and watch folders." } }
       ]
     }
   ]
@@ -173,8 +231,8 @@
 </div></div></header>
 <section id="compare" class="wrap" aria-label="Compare photos">
 <div class="photo">
-<img src="assets/puffin-tyniy.webp" alt="Puffin after compression" width="2200" height="1467">
-<img class="original" src="assets/puffin-original.webp" alt="Original puffin" width="2200" height="1467">
+<img src="assets/puffin-tyniy.webp" srcset="assets/puffin-tyniy-1200.webp 1200w, assets/puffin-tyniy.webp 2200w" sizes="(max-width: 940px) 90vw, (max-width: 1310px) 88vw, 1152px" alt="Puffin photo compressed with Tyniy to 511 KB with no visible quality loss" width="2200" height="1467" fetchpriority="high" decoding="async">
+<img class="original" src="assets/puffin-original.webp" srcset="assets/puffin-original-1200.webp 1200w, assets/puffin-original.webp 2200w" sizes="(max-width: 940px) 90vw, (max-width: 1310px) 88vw, 1152px" alt="Original uncompressed puffin photo at 7.23 MB" width="2200" height="1467" fetchpriority="high" decoding="async">
 <span class="tag before">Original <b>7.23 MB</b></span><span class="tag after">Tyniy <b>511 KB</b></span>
 <div class="split"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8-4 4 4 4m6-8 4 4-4 4"/></svg></div>
 <input type="range" min="0" max="100" value="50" aria-label="Original photo width" aria-describedby="instruction">
@@ -205,16 +263,16 @@
     </div>
 
     <div class="strip phones-strip" id="strip-iphone" role="tabpanel" aria-labelledby="tab-iphone" tabindex="0">
-      <figure><img src="assets/store/iphone-01-hero.webp" alt="Free up space. Same photos. Tyniy on iPhone after a run: 63 MB saved, 66% smaller" width="660" height="1434" loading="lazy"><figcaption>Space back, right in your library</figcaption></figure>
-      <figure><img src="assets/store/iphone-02-batch.webp" alt="Pick photos. Tyniy does the rest. Tyniy compressing a batch in dark mode" width="660" height="1434" loading="lazy"><figcaption>Whole albums at once</figcaption></figure>
-      <figure><img src="assets/store/iphone-03-compare.webp" alt="Compare it yourself. The original and Tyniy's version side by side, 9 MB to 2.4 MB" width="660" height="1434" loading="lazy"><figcaption>Compare any photo with its original</figcaption></figure>
+      <figure><img src="assets/store/iphone-01-hero.webp" alt="Free up space. Same photos. Tyniy on iPhone after a run: 63 MB saved, 66% smaller" width="660" height="1434" loading="lazy" decoding="async"><figcaption>Space back, right in your library</figcaption></figure>
+      <figure><img src="assets/store/iphone-02-batch.webp" alt="Pick photos. Tyniy does the rest. Tyniy compressing a batch in dark mode" width="660" height="1434" loading="lazy" decoding="async"><figcaption>Whole albums at once</figcaption></figure>
+      <figure><img src="assets/store/iphone-03-compare.webp" alt="Compare it yourself. The original and Tyniy's version side by side, 9 MB to 2.4 MB" width="660" height="1434" loading="lazy" decoding="async"><figcaption>Compare any photo with its original</figcaption></figure>
 
     </div>
     <div class="strip mac-strip" id="strip-mac" role="tabpanel" aria-labelledby="tab-mac" tabindex="0" hidden>
-      <figure><img src="assets/store/mac-01-hero.webp" alt="Much smaller photos. No visible difference. Tyniy for Mac after compressing 12 photos" width="1440" height="900" loading="lazy"><figcaption>Drop photos and videos, get files often more than half smaller</figcaption></figure>
-      <figure><img src="assets/store/mac-02-batch.webp" alt="Whole photoshoots in one go. Tyniy for Mac compressing several photos at once" width="1440" height="900" loading="lazy"><figcaption>Whole photoshoots in one go</figcaption></figure>
-      <figure><img src="assets/store/mac-03-compare.webp" alt="Compare it yourself. Tyniy's compare view with the original on the left" width="1440" height="900" loading="lazy"><figcaption>Check any photo at 100%</figcaption></figure>
-      <figure><img src="assets/store/mac-04-safe.webp" alt="Safe by design. Replaced originals go to the Trash, where you can restore them" width="1440" height="900" loading="lazy"><figcaption>Originals go to the Trash, where you can restore them</figcaption></figure>
+      <figure><img src="assets/store/mac-01-hero.webp" alt="Much smaller photos. No visible difference. Tyniy for Mac after compressing 12 photos" width="1440" height="900" loading="lazy" decoding="async"><figcaption>Drop photos and videos, get files often more than half smaller</figcaption></figure>
+      <figure><img src="assets/store/mac-02-batch.webp" alt="Whole photoshoots in one go. Tyniy for Mac compressing several photos at once" width="1440" height="900" loading="lazy" decoding="async"><figcaption>Whole photoshoots in one go</figcaption></figure>
+      <figure><img src="assets/store/mac-03-compare.webp" alt="Compare it yourself. Tyniy's compare view with the original on the left" width="1440" height="900" loading="lazy" decoding="async"><figcaption>Check any photo at 100%</figcaption></figure>
+      <figure><img src="assets/store/mac-04-safe.webp" alt="Safe by design. Replaced originals go to the Trash, where you can restore them" width="1440" height="900" loading="lazy" decoding="async"><figcaption>Originals go to the Trash, where you can restore them</figcaption></figure>
 
     </div>
     <div class="paging"><button aria-label="Previous screenshot">←</button><button aria-label="Next screenshot">→</button></div>
@@ -231,7 +289,7 @@
 <details id="sd-card"><summary>SD cards and external drives</summary><p>Connect a card reader to your iPhone or iPad. Choose files or the DCIM folder in Files, then select Save to Files. Save copies to a folder or choose Replace Originals. Check your backup first. A card has no Recently Deleted folder.</p></details>
 <details><summary>Privacy and offline use</summary><p>Compression runs on your device, even offline. Tyniy needs no account and collects no analytics. <a href="privacy.html">Read the privacy policy</a>.</p></details>
 </div></section>
-<section id="review">
+<section id="review" aria-label="App Store reviews">
   <div class="wrap quote">
 
     <blockquote>
@@ -269,15 +327,15 @@
       <details><summary>Is Tyniy a free JPEGmini alternative?</summary><p>Yes. Like JPEGmini, Tyniy shrinks photos without visible loss, but it's free without daily limits, runs on iPhone and iPad as well as the Mac, and includes PNG, video, WebP and AVIF output and watch folders. See the <a href="#jpegmini">comparison</a>.</p></details>
       <details id="jpegmini"><summary>Tyniy vs. JPEGmini</summary>
     <table>
-      <thead><tr><th></th><th>Tyniy</th><th>JPEGmini</th></tr></thead>
+      <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Tyniy</th><th scope="col">JPEGmini</th></tr></thead>
       <tbody>
-        <tr><th>Price</th><td class="yes"><span class="dot"></span>Free, no limits</td><td class="dim">From $59 one-time; free tier limited to 50 images a day</td></tr>
-        <tr><th>Platforms</th><td class="yes"><span class="dot"></span>Mac, iPhone and iPad</td><td class="dim">Mac and Windows</td></tr>
-        <tr><th>Photo formats</th><td class="yes"><span class="dot"></span>JPEG, HEIC and PNG</td><td class="dim">JPEG and HEIC</td></tr>
-        <tr><th>Output for websites</th><td class="yes"><span class="dot"></span>WebP and AVIF</td><td class="dim">JPEG</td></tr>
-        <tr><th>Videos</th><td class="yes"><span class="dot"></span>Included</td><td class="dim">Pro edition ($59) and up</td></tr>
-        <tr><th>Watch folders</th><td class="yes"><span class="dot"></span>Included (Mac)</td><td class="dim">Pro + Automations edition ($99)</td></tr>
-        <tr><th>On-device</th><td class="yes"><span class="dot"></span>Yes</td><td class="yes">Yes</td></tr>
+        <tr><th scope="row">Price</th><td class="yes"><span class="dot"></span>Free, no limits</td><td class="dim">From $59 one-time; free tier limited to 50 images a day</td></tr>
+        <tr><th scope="row">Platforms</th><td class="yes"><span class="dot"></span>Mac, iPhone and iPad</td><td class="dim">Mac and Windows</td></tr>
+        <tr><th scope="row">Photo formats</th><td class="yes"><span class="dot"></span>JPEG, HEIC and PNG</td><td class="dim">JPEG and HEIC</td></tr>
+        <tr><th scope="row">Output for websites</th><td class="yes"><span class="dot"></span>WebP and AVIF</td><td class="dim">JPEG</td></tr>
+        <tr><th scope="row">Videos</th><td class="yes"><span class="dot"></span>Included</td><td class="dim">Pro edition ($59) and up</td></tr>
+        <tr><th scope="row">Watch folders</th><td class="yes"><span class="dot"></span>Included (Mac)</td><td class="dim">Pro + Automations edition ($99)</td></tr>
+        <tr><th scope="row">On-device</th><td class="yes"><span class="dot"></span>Yes</td><td class="yes">Yes</td></tr>
       </tbody>
     </table>
     <p class="fine">JPEGmini is a trademark of its owner. Based on jpegmini.com/pricing, October 2026.</p>
@@ -287,10 +345,10 @@
 </section>
 
 
-<section id="download" class="wrap block"><img width="96" height="96" src="assets/icon-iphone.png" alt=""><h2>Make room for more.</h2><p>Free for iPhone, iPad and Mac.</p><div class="downloads">
+<section id="download" class="wrap block"><img width="96" height="96" src="assets/icon-192.png" alt="" loading="lazy" decoding="async"><h2>Make room for more.</h2><p>Free for iPhone, iPad and Mac.</p><div class="downloads">
 <a class="store" href="https://apps.apple.com/app/apple-store/id6747710470?pt=127791179&amp;ct=tyniy-web&amp;mt=8"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.1 12.6c0-2 1.2-3.6 3-4.6-1.1-1.5-2.7-2.3-4.4-2.4-1.9-.2-3.5 1.1-4.4 1.1-.9 0-2.3-1.1-3.9-1.1-2 0-3.9 1.2-4.9 3-2.1 3.6-.5 9 1.5 11.9 1 1.5 2 3 3.6 2.9 1.4 0 2-1 3.8-1 1.9 0 2.4 1 3.9 1 1.6 0 2.6-1.5 3.6-2.9.9-1.3 1.5-2.6 1.8-3.6-2.1-.8-3.6-2.4-3.6-4.3ZM15.5 3.7C16.3 2.7 16.9 1.4 16.8 0c-1.3.1-2.8.9-3.7 1.9-.8.9-1.5 2.3-1.3 3.6 1.4.1 2.8-.7 3.7-1.8Z"/></svg><span><small>Download for</small>iPhone &amp; iPad</span></a>
 <a class="store" href="https://apps.apple.com/app/apple-store/id6748950345?pt=127791179&amp;ct=tyniy-web&amp;mt=12"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M17.1 12.6c0-2 1.2-3.6 3-4.6-1.1-1.5-2.7-2.3-4.4-2.4-1.9-.2-3.5 1.1-4.4 1.1-.9 0-2.3-1.1-3.9-1.1-2 0-3.9 1.2-4.9 3-2.1 3.6-.5 9 1.5 11.9 1 1.5 2 3 3.6 2.9 1.4 0 2-1 3.8-1 1.9 0 2.4 1 3.9 1 1.6 0 2.6-1.5 3.6-2.9.9-1.3 1.5-2.6 1.8-3.6-2.1-.8-3.6-2.4-3.6-4.3ZM15.5 3.7C16.3 2.7 16.9 1.4 16.8 0c-1.3.1-2.8.9-3.7 1.9-.8.9-1.5 2.3-1.3 3.6 1.4.1 2.8-.7 3.7-1.8Z"/></svg><span><small>Download for</small>Mac</span></a>
 </div></section></main>
-<footer><div class="wrap"><a class="brand" href="index.html"><img width="36" height="36" src="assets/apple-touch-icon.png" alt="">Tyniy</a>
+<footer><div class="wrap"><a class="brand" href="/"><img width="36" height="36" src="assets/apple-touch-icon.png" alt="">Tyniy</a>
 <span>© 2026 MILIVON</span><div><a href="mailto:contact@tyniy.com">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></div></div></footer>
 </body></html>

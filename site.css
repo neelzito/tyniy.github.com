@@ -24,6 +24,7 @@ img,svg{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid light-dark(#a86200,var(--accent));outline-offset:4px}
 .skip{position:absolute;top:-100px;left:1rem;padding:1rem;background:var(--bg);z-index:5}
 .skip:focus{top:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .wrap{width:min(1152px,88%);margin-inline:auto}
 .bar,.brand,.tools,#links,.download,.store,.downloads,.caption,footer .wrap,footer .wrap>div,.tabs,.samples,.paging{display:flex;align-items:center}
 nav{position:relative;z-index:4}

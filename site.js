@@ -54,8 +54,19 @@ function comparePhotos() {
     samples.forEach(item => item.setAttribute('aria-pressed', item === button));
     images.forEach((image, i) => {
       const version = i ? 'original' : 'tyniy';
-      image.src = 'assets/' + (pine ? 'detail-' + version + '.jpg' : 'puffin-' + version + '.webp');
-      image.alt = (pine ? 'Pine cone' : 'Puffin') + (i ? ' before compression' : ' after compression');
+      if (pine) {
+        image.removeAttribute('srcset');
+        image.src = 'assets/detail-' + version + '.jpg';
+        image.alt = i
+          ? 'Original uncompressed pine cone photo at 9.0 MB'
+          : 'Pine cone photo compressed with Tyniy to 2.4 MB with no visible quality loss';
+      } else {
+        image.srcset = `assets/puffin-${version}-1200.webp 1200w, assets/puffin-${version}.webp 2200w`;
+        image.src = 'assets/puffin-' + version + '.webp';
+        image.alt = i
+          ? 'Original uncompressed puffin photo at 7.23 MB'
+          : 'Puffin photo compressed with Tyniy to 511 KB with no visible quality loss';
+      }
     });
     const [name, percent, before, after] = pine
       ? ['Pine cone', 73, '9.0 MB', '2.4 MB']
